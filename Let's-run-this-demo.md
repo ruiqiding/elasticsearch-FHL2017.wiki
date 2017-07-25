@@ -4,7 +4,7 @@
 
 _Elasticsearch is up and running now_
 
-3. Install Postman
+3. (Optional if curl is your best friend) Install Postman
 * App https://www.getpostman.com/apps
 * Chrome https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?hl=en
 
