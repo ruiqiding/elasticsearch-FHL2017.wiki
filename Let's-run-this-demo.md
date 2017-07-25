@@ -1,3 +1,4 @@
+0. Install Java http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 1. Download Elasticsearch https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.5.1.zip
 2. Run bin/elasticsearch (or bin\elasticsearch.bat on Windows)
 
