@@ -10,7 +10,7 @@ _Elasticsearch is up and running now_
 
 4. (Optional) Install elasticsearch python client if you have Python installed: "pip install elasticsearch"
 
-_Next, let's create an index, index and search yammer messages using Elasticsearch RESTful API_
+_Next, let's create an index, then index and search yammer messages using Elasticsearch RESTful API_
 
 5. Use Postman or curl to follow https://github.com/ruiqiding/elasticsearch-FHL2017/blob/master/restful.txt
 6. Programmer's way: use Python to run https://github.com/ruiqiding/elasticsearch-FHL2017/blob/master/python.py
